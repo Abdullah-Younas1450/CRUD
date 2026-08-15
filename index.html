@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Inventory Management</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="left">
+            <div class="nav">
+                <ul>
+                    <li><a href="index.html"> Items</a></li>
+                    <li><a href="brands.html">Brands</a></li>
+                    <li><a href="model.html"> Models</a></li>
+                </ul>
+            </div>
+
+            <div class="footer">
+                <p>@2026 Inventory APP</p>
+            </div>
+        </div>
+        <div class="right">
+
+            <div class="topbar">
+                <h2>Items</h2>
+
+                <button class="add-btn">+ Add New Item</button>
+            </div>
+
+            <section class="formsection">
+                <form action="">
+                    <h3>Add New Item</h3>
+
+                    <div class="form1">
+                        <label for="">Name</label>
+                        <input type="text" name="itemname" id="">
+                    </div>
+
+                    <div class="form1">
+                        <label for="">Brand</label>
+
+                        <select name="brand" id="brand">
+                            <option value="">Select Brand</option>
+                           
+                        </select>
+                    </div>
+
+
+                    <div class="form1">
+                        <label for="">Model</label>
+
+                        <select name="model" id="model">
+                            <option value="">Select Model</option>
+                        </select>
+                    </div>
+
+                    <div class="form1">
+                        <label for="">Date</label>
+                        <input type="date" name="date" id="">
+                    </div>
+
+                    <button>Save</button>
+                </form>
+
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Brand</th>
+                            <th>Model</th>
+                            <th>Date Added</th>
+                            <th colspan="2">Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody class="tdata">
+                    </tbody>
+                </table>
+
+                <div class="table-bottom">
+
+                    <p class="showing"></p>
+
+                    <div class="tablenextprevious">
+                        <button id="prev">‹</button>
+                        <div id="pages"></div>
+                        <button id="next">›</button>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

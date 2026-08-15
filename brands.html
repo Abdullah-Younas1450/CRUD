@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Inventory Management</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="left">
+            <div class="nav">
+                <ul>
+                    <li><a href="index.html"> Items</a></li>
+                    <li><a href="brands.html">Brands</a></li>
+                    <li><a href="model.html"> Models</a></li>
+                </ul>
+            </div>
+
+            <div class="footer">
+                <p>@2026 Inventory APP</p>
+            </div>
+        </div>
+        <div class="right">
+
+            <div class="topbar">
+                <h2>Brand</h2>
+
+                <button class="add-btn">+ Add New Brand</button>
+            </div>
+
+            <section class="formsection">
+                <form action="" id="brandform">
+
+                    <h3>Add New Brand</h3>
+
+                    <div class="form1">
+                        <label for="">Name</label>
+                        <input type="text" name="brandname" id="">
+                    </div>
+
+                    <button>Save</button>
+
+                </form>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Items Count</th>
+                            <th>Models Count</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody class="tdata">
+                    </tbody>
+                </table>
+
+                <div class="table-bottom">
+
+                    <p class="showing"></p>
+
+                    <div class="tablenextprevious">
+                        <button id="prev">‹</button>
+                        <div id="pages"></div>
+                        <button id="next">›</button>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+    </div>
+
+    <script src="brand.js"></script>
+</body>
+
+</html>
